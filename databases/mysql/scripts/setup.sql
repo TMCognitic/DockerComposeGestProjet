@@ -1,5 +1,7 @@
 CREATE SCHEMA GestProjet;
 
+USE GestProjet;
+
 CREATE TABLE Projet
 (
     Id int not null auto_increment,
